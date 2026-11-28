@@ -4,6 +4,8 @@
 !/.gitattributes
 !/LICENSE
 !/README.md
+!/.github/
+!/test/
 !/.claude-plugin/
 !/.agents/
 !/cross-agent/
