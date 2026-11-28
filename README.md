@@ -8,7 +8,7 @@ The marketplace has two plugins:
 
 | Plugin | What it does |
 |---|---|
-| [cross-agent](cross-agent/) | Sends a message from one agent session into another on the same Windows computer, across Claude Code, Codex, and DeepSeek Harness. |
+| [cross-agent](cross-agent/) | Sends a message from one agent session into another on the same computer, across Claude Code, Codex, and DeepSeek Harness. |
 | [moyu](https://github.com/cucarol/moyu) | Lets you play roulette, blackjack, or Yacht dice with your agent at a table in your browser. cross-agent wakes the agent when its turn comes. |
 
 ## Install a plugin
