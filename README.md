@@ -1,46 +1,36 @@
 # cucai
 
-Small tools for working with AI coding agents, and the `cucai` plugin marketplace that ships them to Claude Code and Codex.
+cucai is a set of small tools for AI coding agents. It is also a plugin marketplace that installs the tools in Claude Code and Codex.
 
 ## Plugins
 
+The marketplace has two plugins:
+
 | Plugin | What it does |
 |---|---|
-| [cross-agent](cross-agent/) | Sends a message from one Agent session into another on the same Windows machine, across Claude Code, Codex and DeepSeek Harness. |
-| [moyu](https://github.com/cucarol/moyu) | Lets you play luck games (roulette, blackjack, Yacht dice) with your agent at a table in your browser; it wakes the agent on its turns through cross-agent. |
+| [cross-agent](cross-agent/) | Sends a message from one agent session into another on the same Windows computer, across Claude Code, Codex, and DeepSeek Harness. |
+| [moyu](https://github.com/cucarol/moyu) | Lets you play roulette, blackjack, or Yacht dice with your agent at a table in your browser. cross-agent wakes the agent when its turn comes. |
 
-## Install
+## Install a plugin
 
-Claude Code:
+To install a plugin in Claude Code, add the cucai marketplace, then install the plugin by name:
 
-```powershell
+```shell
 claude plugin marketplace add cucarol/cucai
-```
-
-```powershell
 claude plugin install cross-agent@cucai
 ```
 
-```powershell
-claude plugin install moyu@cucai
-```
+To install a plugin in Codex, add the cucai marketplace, then add the plugin by name:
 
-Codex:
-
-```powershell
+```shell
 codex plugin marketplace add cucarol/cucai
-```
-
-```powershell
 codex plugin add cross-agent@cucai
 ```
 
-```powershell
-codex plugin add moyu@cucai
-```
+To install moyu, use `moyu@cucai` in place of `cross-agent@cucai`.
 
-For DeepSeek Harness, see [cross-agent's install section](cross-agent/README.md#install).
+To use cross-agent with DeepSeek Harness, follow [Install in DeepSeek Harness](cross-agent/README.md#install-in-deepseek-harness).
 
 ## License
 
-[MIT](LICENSE)
+cucai is under the [MIT License](LICENSE).
