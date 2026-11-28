@@ -9,6 +9,14 @@
       "name": "cross-agent",
       "source": "./cross-agent",
       "description": "Send a message from one Agent session into another on this machine, across Claude Code, Codex and DeepSeek Harness."
+    },
+    {
+      "name": "moyu",
+      "source": {
+        "source": "github",
+        "repo": "cucarol/moyu"
+      },
+      "description": "Play luck games (roulette, blackjack, Yacht dice) with your agent at a table in your browser. It plays its own seat and is woken on its turns through cross-agent."
     }
   ]
 }
