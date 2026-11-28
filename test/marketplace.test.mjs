@@ -26,9 +26,12 @@ test("each Claude Code entry points at a plugin of the same name", () => {
     if (typeof p.source === "string") {
       assert.ok(p.source.startsWith("./"), `${p.name}: a local source starts with ./`);
       assert.equal(json(p.source, ".claude-plugin", "plugin.json").name, p.name);
-    } else {
-      assert.equal(p.source.source, "github", `${p.name}: source kind`);
+    } else if (p.source.source === "github") {
       assert.match(p.source.repo, /^[\w.-]+\/[\w.-]+$/, `${p.name}: repo is owner/name`);
+    } else {
+      assert.equal(p.source.source, "git-subdir", `${p.name}: source kind`);
+      assert.match(p.source.url, /^https:\/\//, `${p.name}: url`);
+      assert.ok(p.source.path && !/^\.\/?$/.test(p.source.path), `${p.name}: git-subdir needs a subfolder, not the repository root`);
     }
   }
 });

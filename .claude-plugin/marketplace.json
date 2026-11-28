@@ -17,6 +17,16 @@
         "repo": "cucarol/moyu"
       },
       "description": "Play luck games (roulette, blackjack, Yacht dice) with your agent at a table in your browser. It plays its own seat and is woken on its turns through cross-agent."
+    },
+    {
+      "name": "tent",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/cucarol/tent.git",
+        "path": "claude-code/plugins/tent",
+        "ref": "plugin-dist"
+      },
+      "description": "Keep a project's context as a graph of what you want, what was said and what came of it, and read what your agent sessions did on a page in your browser. Comments on it reach the agent session you choose."
     }
   ]
 }

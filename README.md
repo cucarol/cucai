@@ -4,12 +4,13 @@ cucai is a set of small tools for AI coding agents. It is also a plugin marketpl
 
 ## Plugins
 
-The marketplace has two plugins:
+The marketplace has three plugins:
 
 | Plugin | What it does |
 |---|---|
 | [cross-agent](cross-agent/) | Sends a message from one agent session into another on the same computer, across Claude Code, Codex, and DeepSeek Harness. |
 | [moyu](https://github.com/cucarol/moyu) | Lets you play roulette, blackjack, or Yacht dice with your agent at a table in your browser. cross-agent wakes the agent when its turn comes. |
+| [tent](https://github.com/cucarol/tent) | Keeps a project's context as a graph of what you want, what was said, and what came of it. A page in your browser shows what each agent session did, and comments on it reach the session you choose. It carries its own cross-agent. |
 
 ## Install a plugin
 
@@ -27,9 +28,9 @@ codex plugin marketplace add cucarol/cucai
 codex plugin add cross-agent@cucai
 ```
 
-To install moyu, use `moyu@cucai` in place of `cross-agent@cucai`.
+To install moyu or tent, use `moyu@cucai` or `tent@cucai` in place of `cross-agent@cucai`. moyu needs cross-agent too; tent carries its own.
 
-To use cross-agent with DeepSeek Harness, follow [Install in DeepSeek Harness](cross-agent/README.md#install-in-deepseek-harness).
+To use cross-agent with DeepSeek Harness, follow [Install in DeepSeek Harness](cross-agent/README.md#install-in-deepseek-harness). To use tent with DeepSeek Harness, follow [its install guide](https://github.com/cucarol/tent/blob/main/docs/INSTALL.md#deepseek-harness).
 
 ## License
 
