@@ -1,0 +1,10 @@
+# This folder also holds work that stays local, so only what is listed here is tracked.
+/*
+!/.gitignore
+!/.gitattributes
+!/LICENSE
+!/README.md
+!/.claude-plugin/
+!/.agents/
+!/cross-agent/
+/cross-agent/FINDINGS.md

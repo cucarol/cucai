@@ -1,0 +1,14 @@
+{
+  "name": "cucai",
+  "owner": {
+    "name": "cucarol"
+  },
+  "description": "Small tools for working with AI coding agents.",
+  "plugins": [
+    {
+      "name": "cross-agent",
+      "source": "./cross-agent",
+      "description": "Send a message from one Agent session into another on this machine, across Claude Code, Codex and DeepSeek Harness."
+    }
+  ]
+}
