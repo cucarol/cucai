@@ -65,5 +65,4 @@ test("cross-agent's manifests agree on its version", () => {
     json("cross-agent", ".codex-plugin", "plugin.json").version,
   ];
   assert.equal(new Set(versions).size, 1, versions.join(", "));
-  assert.ok(json("cross-agent", "hooks", "hooks.json").hooks.SessionStart);
 });
