@@ -8,7 +8,7 @@
     {
       "name": "cross-agent",
       "source": "./cross-agent",
-      "description": "Send a message from one Agent session into another on this machine, across Claude Code, Codex and DeepSeek Harness."
+      "description": "Send a message from one Agent session into another on this machine, across Claude Code, Codex, DeepSeek Harness and Antigravity."
     },
     {
       "name": "moyu",
