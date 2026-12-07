@@ -22,9 +22,3 @@ jobs:
           node-version: ${{ matrix.node }}
       - name: Check the marketplace files
         run: node --test test/*.test.mjs
-      - name: Typecheck cross-agent
-        working-directory: cross-agent
-        run: npm run typecheck
-      - name: Test cross-agent
-        working-directory: cross-agent
-        run: npm test

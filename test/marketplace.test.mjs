@@ -56,14 +56,3 @@ test("each Codex entry has a source Codex accepts", () => {
     }
   }
 });
-
-test("cross-agent's manifests agree on its version", () => {
-  const versions = [
-    json("cross-agent", "package.json").version,
-    json("cross-agent", "dsh", "package.json").version,
-    json("cross-agent", ".claude-plugin", "plugin.json").version,
-    json("cross-agent", ".codex-plugin", "plugin.json").version,
-    json("cross-agent", ".antigravity-plugin", "plugin.json").version,
-  ];
-  assert.equal(new Set(versions).size, 1, versions.join(", "));
-});

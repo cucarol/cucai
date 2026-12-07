@@ -7,8 +7,8 @@
     {
       "name": "cross-agent",
       "source": {
-        "source": "local",
-        "path": "./cross-agent"
+        "source": "url",
+        "url": "https://github.com/cucarol/cross-agent.git"
       },
       "policy": {
         "installation": "AVAILABLE",

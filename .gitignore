@@ -8,5 +8,3 @@
 !/test/
 !/.claude-plugin/
 !/.agents/
-!/cross-agent/
-/cross-agent/FINDINGS.md

@@ -7,7 +7,10 @@
   "plugins": [
     {
       "name": "cross-agent",
-      "source": "./cross-agent",
+      "source": {
+        "source": "github",
+        "repo": "cucarol/cross-agent"
+      },
       "description": "Send a message from one Agent session into another on this machine, across Claude Code, Codex, DeepSeek Harness and Antigravity."
     },
     {
